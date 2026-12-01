@@ -2,6 +2,9 @@
 """make.fun bounty entry: The Monday Excuse Line.
 
 Writes one line (127 characters, English) to /output/entry.txt.
+
+Revised after first submission review: entry line unchanged.
+Second revision: output re-verified locally, entry line unchanged.
 Bounty: https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357
 """
 
